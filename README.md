@@ -1,51 +1,41 @@
-# 💫 About Me  
-👋 Hi, I'm [Frank Mwangi]!  
-🚀 A passionate developer with expertise in Java, Spring, Spring Boot, ReactJS, and Machine Learning.  
-🌐 I specialize in building scalable web applications and integrating intelligent systems to deliver impactful solutions.  
-💡 With a strong foundation in backend development, frontend design, and AI-driven tools, I strive to create meaningful user experiences.  
-💻 Proficient in developing robust applications and incorporating machine learning to solve complex problems.  
-🔧 I enjoy collaborating with like-minded professionals to bring innovative ideas to life.  
+## Hi, I'm Frank 👋
 
-## 🌱 Currently Exploring  
-- Advanced Spring Boot features and microservices architecture.  
-- Building seamless user interfaces with ReactJS.  
-- Machine Learning algorithms and applications.  
-- Database optimization and best practices for PostgreSQL.  
+**Backend engineer in Nairobi, building payments and compliance systems.**
 
-## 📫 Let's Connect  
-[LinkedIn](#)  
-[Twitter](#)  
-[Portfolio](#)  
+I design and build the backend systems that move money and keep it compliant: payment and remittance rails, KYC and AML pipelines, and the controls that let AI agents act safely. I work mostly in **Java, Go and Python**.
 
-## 🛠️ Tech Stack  
-### **Languages**  
-- Java, Python, JavaScript, SQL  
+For three years I've built for fintechs across Central and East Africa and Europe: a cross-border remittance platform, mobile-money and bill-payment services, an in-house AML transaction-monitoring system, and the integration with GIMAC, Central Africa's interbank switch, across all six CEMAC countries. Today I'm architecting a KYC/KYB identity-verification platform at Intact-ID.
 
-### **Backend**  
-- Spring, Spring Boot, REST APIs  
+**Right now:** working out where an AI agent should stop and ask a person.
 
-### **Frontend**  
-- ReactJS, HTML, CSS, Tailwind CSS  
-
-### **Database**  
-- PostgreSQL, MySQL, MongoDB  
-
-### **Tools and Platforms**  
-- Git, Docker, IntelliJ IDEA, Postman, Jupyter Notebook, AWS, Apache Kafka, Maven, Gradle  
-
-### **CI/CD & Deployment**  
-- Jenkins, Netlify, Heroku  
+[Website](https://hirefrank.vercel.app) · [LinkedIn](https://www.linkedin.com/in/frank-mwangi-dev) · [Email](mailto:frankmwangi8118@gmail.com) · [CV](https://hirefrank.vercel.app/cv)
 
 ---
 
+### Selected work
 
+| Project | What it is | |
+|---|---|---|
+| **Post-quantum crypto inventory** | A Go CLI that finds RSA, ECC and Diffie-Hellman in code, files and TLS/SSH endpoints, ranks what to replace first by how long it has to stay safe, and writes a CycloneDX CBOM | [Code](https://github.com/FrankMwangi8118/post-quantum-cryptography-inventory) · [Write-up](https://hirefrank.vercel.app/solutions/pqc-inventory) |
+| **Screening & customer risk assessment** | Multi-tenant sanctions, debarment and PEP screening, with risk models each client defines as versioned data and every score explainable to an auditor | [Code](https://github.com/intact-id/screening-and-cra-service) · [Write-up](https://hirefrank.vercel.app/solutions/screening-and-cra) |
+| **PayFuse** | A TypeScript orchestration layer over African payment providers (Paystack, Flutterwave, MTN MoMo, Interswitch, OPay), with per-provider circuit breakers | [Code](https://github.com/FrankMwangi8118/Unified-payment-orchestration-layer) · [Write-up](https://hirefrank.vercel.app/solutions/payfuse) |
+| **Countersign** | An approval layer for AI agents: before an agent moves money or changes an account, it checks the company's rules and answers allow, deny or "ask these people", with signed receipts | [Write-up](https://hirefrank.vercel.app/solutions/countersign) |
+| **Remittance payment switch** | The routing and switching core of a cross-border remittance platform, in production: partner, wallet and corridor rules plus live provider health | [Write-up](https://hirefrank.vercel.app/solutions/remittance-switch) |
+| **Universal Tracker** | A metadata-driven data platform in Spring Boot and Postgres: define fields, views and automations at runtime and get a CRM, a bug tracker or an inventory | [Code](https://github.com/FrankMwangi8118/universal-tracker) · [Write-up](https://hirefrank.vercel.app/solutions/universal-tracker) |
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/frank mwangi) 
+Every system on my site comes with the decisions behind it: what I picked, what I didn't, and what it cost. → [hirefrank.vercel.app/decisions](https://hirefrank.vercel.app/decisions)
 
-# 💻 Tech Stack:
-![Apache Groovy](https://img.shields.io/badge/Apache%20Groovy-4298B8.svg?style=for-the-badge&logo=Apache+Groovy&logoColor=white) ![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+---
 
-[![](https://visitcount.itsvg.in/api?id=FrankMwangi8118&icon=0&color=0)](https://visitcount.itsvg.in)
+### What I work with
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **Languages:** Java, Go, Python, TypeScript, SQL
+- **Frameworks:** Spring Boot, Spring WebFlux, Gin, FastAPI, React
+- **Architecture:** event-driven systems, Kafka, RabbitMQ, Redis, ISO 20022, REST, gRPC, OAuth/JWT, MCP
+- **Payments and compliance:** remittance, mobile money, interbank switches, AML monitoring, KYC/KYB, sanctions and PEP screening, risk scoring
+- **AI:** agent skills, human-in-the-loop controls for agents
+- **Infrastructure:** Docker, Kubernetes, Helm, GitHub Actions, Jenkins, Traefik, Grafana, PostgreSQL, MySQL
+
+---
+
+**Open to** full-time backend or platform roles, and contract or consulting work, remote or on-site in Nairobi. [Get in touch](mailto:frankmwangi8118@gmail.com).
